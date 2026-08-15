@@ -429,7 +429,7 @@ Development is the primary environment used for iterative testing and validation
 
 ![Screenshot 11 — Development Docker Variables](screenshots/11-development-docker-vars.png)
 
-![Screenshot 12 — Development Playbook Validation](screenshots/12-development-playbook-validatio.png)
+![Screenshot 12 — Development Playbook Validation](screenshots/12-development-playbook-validation.png)
 
 ---
 
@@ -471,7 +471,7 @@ ansible-playbook playbooks/deploy-docker.yml \
 
 Check mode simulates supported changes rather than applying them. It is useful for detecting missing variables, incorrect module arguments, and other issues before a real run ([Ansible Check Mode](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_checkmode.html)).
 
-![Screenshot 12 — Development Playbook Validation](screenshots/12-development-playbook-validatio.png)
+![Screenshot 12 — Development Playbook Validation](screenshots/12-development-playbook-validation.png)
 
 ---
 
@@ -663,7 +663,7 @@ Shows the main playbook that orchestrates the four roles.
 Displays Development-specific variable values used during validation.
 
 ### Screenshot 12 — Development Playbook Validation
-![Screenshot 12](screenshots/12-development-playbook-validatio.png)
+![Screenshot 12](screenshots/12-development-playbook-validation.png)
 
 Evidence of syntax-check / validation runs against the Development inventory.
 
